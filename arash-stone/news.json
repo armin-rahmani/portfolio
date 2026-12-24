@@ -1,0 +1,141 @@
+{
+  "updatedAt": "2026-12-24T15:00:00.000Z",
+  "items": [
+    {
+      "id": "deep-seam-2026",
+      "date": {
+        "en": "FEB 2026",
+        "fa": "بهمن ۱۴۰۴",
+        "tr": "ŞUB 2026",
+        "ar": "فبراير ٢٠٢٦"
+      },
+      "tag": {
+        "en": "QUARRY",
+        "fa": "معدن",
+        "tr": "OCAK",
+        "ar": "المحجر"
+      },
+      "title": {
+        "en": "New 42-Meter Deep Seam Opened at Pietra Grey Quarry",
+        "fa": "گشایش جبهه تازه استخراج در عمق ۴۲ متری معدن لاشتر",
+        "tr": "Lashotor Ocağında 42 Metre Derinlikte Yeni Damar Açıldı",
+        "ar": "افتتاح جبهة استخراج جديدة بعمق ٤٢ متراً في محجر لاشتر"
+      },
+      "excerpt": {
+        "en": "Fresh dense charcoal blocks with crisp diagonal white calcite veins are now entering slab production.",
+        "fa": "بلوک‌های تازه با رنگ ذغالی متراکم و رگه‌های روشن سفید وارد خط برش اسلب شدند.",
+        "tr": "Keskin diyagonal beyaz kalsit damarlı yoğun koyu bloklar plaka üretim hattına alındı.",
+        "ar": "دخول كتل فحمية كثيفة جديدة بعروق الكالسيت البيضاء إلى خط تصنيع الألواح."
+      },
+      "body": {
+        "en": "Following six months of precision diamond-wire bench preparation in Isfahan, our deep Pietra Grey seam is delivering 25-ton quarry blocks with 0.18% water absorption and remarkable tonal continuity across large-scale multi-floor orders.",
+        "fa": "پس از شش ماه آماده‌سازی دقیق پله‌های استخراج با سیم‌برش الماسه در اصفهان، لایه عمیق معدن لاشتر اکنون بلوک‌های ۲۵ تنی با جذب آب ۰/۱۸ درصد و یکدستی کم‌نظیر برای پروژه‌های بزرگ معماری تولید می‌کند.",
+        "tr": "İsfahan’daki altı aylık elmas tel basamak hazırlığının ardından derin Lashotor damarı %0,18 su emme oranına sahip 25 tonluk bloklar sunuyor.",
+        "ar": "بعد ستة أشهر من التحضير الدقيق بالأسلاك الماسية في أصفهان، تنتج الجبهة العميقة كتلاً بوزن ٢٥ طناً وبامتصاص ماء ٠.١٨٪ فقط."
+      },
+      "image": "/media/company/fe7fbe4cbb.webp"
+    },
+    {
+      "id": "epoxy-line-upgrade",
+      "date": {
+        "en": "JAN 2026",
+        "fa": "دی ۱۴۰۴",
+        "tr": "OCA 2026",
+        "ar": "يناير ٢٠٢٦"
+      },
+      "tag": {
+        "en": "SLAB FACTORY",
+        "fa": "کارخانه اسلب",
+        "tr": "PLAKA FABRİKASI",
+        "ar": "مصنع الألواح"
+      },
+      "title": {
+        "en": "Automated 120-Hour Vacuum Resin Chamber Commissioned",
+        "fa": "راه‌اندازی سامانه تمام‌خودکار فرآوری ۱۲۰ ساعته رزین در خلأ",
+        "tr": "Otomatik 120 Saatlik Vakum Reçine Hattı Devreye Alındı",
+        "ar": "تشغيل غرفة معالجة الراتنج بالتفريغ الآلي لمدة ١٢٠ ساعة"
+      },
+      "excerpt": {
+        "en": "Upgraded Italian curing ovens guarantee mirror-grade gloss and zero-porosity structural strength.",
+        "fa": "کوره‌های نوین فرآوری ایتالیایی جلای آینه‌ای ماندگار و استحکام ساختاری کامل اسلب‌ها را تضمین می‌کنند.",
+        "tr": "Yeni İtalyan kürleme fırınları ayna parlaklığı ve sıfır gözenekli yapısal dayanım sağlıyor.",
+        "ar": "أفران المعالجة الإيطالية المطورة تضمن لمعاناً مرآتياً وقوة هيكلية فائقة للألواح."
+      },
+      "body": {
+        "en": "Every 20mm and 30mm Pietra Grey slab now completes a controlled five-day thermal and vacuum resin rest before entering our multi-head diamond polishing line, elevating surface clarity for international luxury projects.",
+        "fa": "هر اسلب ۲۰ و ۳۰ میلی‌متری لاشتر اکنون پیش از ورود به خط پرداخت الماسه، پنج شبانه‌روز کامل در دمای کنترل‌شده و خلأ تثبیت می‌شود تا شفافیت سطح و دوام آن به بالاترین تراز جهانی برسد.",
+        "tr": "Her 20mm ve 30mm plaka çok kafalı elmas cila hattına girmeden önce kontrollü beş günlük vakum kürünü tamamlar.",
+        "ar": "تمر كل لوحة بسماكة ٢٠ و٣٠ ملم بدورة معالجة حرارية وتفريغ لمدة خمسة أيام كاملة قبل الصقل الماسي النهائي."
+      },
+      "image": "/media/factory/inline.jpg"
+    },
+    {
+      "id": "gulf-showcase",
+      "date": {
+        "en": "DEC 2025",
+        "fa": "آذر ۱۴۰۴",
+        "tr": "ARA 2025",
+        "ar": "ديسمبر ٢٠٢٥"
+      },
+      "tag": {
+        "en": "EXPORT",
+        "fa": "صادرات",
+        "tr": "İHRACAT",
+        "ar": "التصدير"
+      },
+      "title": {
+        "en": "14,000 m² Calibrated Pietra Grey Delivered to Dubai & Doha",
+        "fa": "تحویل ۱۴ هزار مترمربع سنگ دقیق لاشتر به پروژه‌های دبی و دوحه",
+        "tr": "Dubai & Doha Projelerine 14.000 m² Kalibre Lashotor Teslimatı",
+        "ar": "تسليم ١٤ ألف متر مربع من رخام لاشتر لمشاريع دبي والدوحة"
+      },
+      "excerpt": {
+        "en": "Matched book-match foyers, 100×100 tiles, and 3cm floating stair treads shipped from one quarry batch.",
+        "fa": "ارسال هم‌زمان سنگ‌های قرینه تالار ورودی، تایل‌های ۱۰۰×۱۰۰ و پله‌های ۳ سانتی‌متری از یک بلوک یکسان.",
+        "tr": "Aynı ocak partisinden book-match lobiler, 100×100 karolar ve 3cm konsol basamaklar teslim edildi.",
+        "ar": "شحن ألواح متناظرة وبلاط ١٠٠×١٠٠ ودرج ٣ سم من نفس الكتلة الصخرية المتجانسة."
+      },
+      "body": {
+        "en": "Our Isfahan export logistics desk completed full sequential numbering, real-lot photography approval, and ISPM-15 fumigated timber crating across twelve consecutive sea and overland shipments.",
+        "fa": "واحد صادرات کارخانه اصفهان تمامی قطعات را با شماره‌گذاری متوالی، تأیید تصویری پیش از بارگیری و بسته‌بندی چوبی استاندارد صادراتی در دوازده محموله پیوسته به مقصد رساند.",
+        "tr": "İsfahan ihracat ekibimiz sıralı numaralandırma, gerçek parti fotoğraf onayı ve standart ahşap sandıklama ile 12 sevkiyatı tamamladı.",
+        "ar": "أتم فريق التصدير في أصفهان الترقيم المتسلسل والتعبئة الخشبية القياسية عبر اثنتي عشرة شحنة متتالية."
+      },
+      "image": "/media/company/7dbca11d01.webp"
+    },
+    {
+      "id": "italy-stone-week",
+      "date": {
+        "en": "NOV 2025",
+        "fa": "آبان ۱۴۰۴",
+        "tr": "KAS 2025",
+        "ar": "نوفمبر ٢٠٢٥"
+      },
+      "tag": {
+        "en": "EXHIBITION",
+        "fa": "نمایشگاه",
+        "tr": "SERGİ",
+        "ar": "المعرض"
+      },
+      "title": {
+        "en": "Arash Stone Co. Unveils Quad Book-Match Collection",
+        "fa": "رونمایی شرکت آرش سنگ از مجموعه قرینه‌سازی چهارگانه",
+        "tr": "Arash Stone Co. Dörtlü Book-Match Koleksiyonunu Tanıttı",
+        "ar": "شركة آرش ستون تكشف عن مجموعة التناظر الرباعي الجديدة"
+      },
+      "excerpt": {
+        "en": "Four consecutive slices opening symmetrically across six-meter architectural feature walls.",
+        "fa": "چهار برش متوالی که با تقارن کامل برای دیوارهای شاخص شش‌متری در کنار هم باز می‌شوند.",
+        "tr": "Altı metrelik mimari duvarlar için simetrik açılan dört ardışık plaka kesimi.",
+        "ar": "أربع شرائح متتالية تفتح بتناظر هندسي كامل للجدران المعمارية بارتفاع ستة أمتار."
+      },
+      "body": {
+        "en": "Designed with European interior architects, our new Quad Book-Match edition pairs razor-matched calcite lines with honed matte or mirror finishes, ready for immediate reservation directly from our Isfahan slab yard.",
+        "fa": "این مجموعه با همکاری معماران بین‌المللی طراحی شده و تقارن دقیق رگه‌های سفید را با پرداخت آینه‌ای یا مات ابریشمی ارائه می‌دهد و هم‌اکنون در سالن اسلب اصفهان آماده بازدید و سفارش است.",
+        "tr": "Avrupalı iç mimarlarla geliştirilen dörtlü koleksiyon, keskin kalsit damarlarını mat veya ayna yüzeylerle buluşturuyor.",
+        "ar": "صُممت المجموعة الجديدة بالتعاون مع معماريين دوليين لتجمع بين دقة العروق البيضاء والتشطيب المرآتي أو المطفي."
+      },
+      "image": "/media/bookmatch/bm-02.webp"
+    }
+  ]
+}
