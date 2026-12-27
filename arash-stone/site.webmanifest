@@ -1,0 +1,16 @@
+{
+  "name": "Arash Stone Co.",
+  "short_name": "Arash Stone",
+  "description": "Exclusive Pietra Grey Marble quarry & architectural stone atelier in Isfahan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0a09",
+  "theme_color": "#0b0a09",
+  "icons": [
+    {
+      "src": "/media/arash-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
